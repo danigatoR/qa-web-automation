@@ -37,28 +37,19 @@ Based on this exploration, the automated tests were designed around the most rel
 
 qa-web-automation/
 │
-├── pages/
-│   ├── base_page.py
-│   ├── login_page.py
-│   ├── products_page.py
-│   ├── cart_page.py
-│   ├── checkout_step_one_page.py
-│   ├── checkout_step_two_page.py
-│   └── checkout_complete_page.py
+├── pages/                 # Page Objects
+├── tests/                 # Test cases
+├── screenshots/           # Failure screenshots
 │
-├── tests/
-│   ├── test_login.py
-│   ├── test_invalid_login.py
-│   ├── test_add_to_cart.py
-│   ├── test_remove_backpack.py
-│   ├── test_checkout_required_first_name.py
-│   ├── test_complete_purchase.py
-│   └── test_generate_pdf.py
-│
-├── screenshots/
-│
-├── conftest.py
-├── pytest.ini
-├── requirements.txt
+├── conftest.py            # Pytest fixtures
+├── pytest.ini             # Pytest configuration
+├── requirements.txt       # Project dependencies
 ├── .gitignore
 └── README.md
+```
+
+## Main directories
+
+- **pages/** — Page Object classes containing selectors, getters and actions for each application page.
+- **tests/** — Automated test scenarios covering positive and negative behaviours.
+- **screenshots/** — Screenshots captured when tests fail. This directory is excluded from version control.
