@@ -35,6 +35,7 @@ Based on this exploration, the automated tests were designed around the most rel
 
 ## Project Structure
 
+<pre>
 qa-web-automation/
 │
 ├── pages/                 # Page Objects
@@ -46,9 +47,9 @@ qa-web-automation/
 ├── requirements.txt       # Project dependencies
 ├── .gitignore
 └── README.md
-```
+</pre>
 
-## Main directories
+### Main directories
 
 - **pages/** — Page Object classes containing selectors, getters and actions for each application page.
 - **tests/** — Automated test scenarios covering positive and negative behaviours.
